@@ -1,0 +1,16 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     main
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _tolower_string, symObjAddr: 0x0, symBinAddr: 0x100002CBC, symSize: 0xC4 }
+  - { offset: 0x4D, size: 0x8, addend: 0x0, symName: _DATA_FILE, symObjAddr: 0x1238, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0xF2, size: 0x8, addend: 0x0, symName: _tolower_string, symObjAddr: 0x0, symBinAddr: 0x100002CBC, symSize: 0xC4 }
+  - { offset: 0x152, size: 0x8, addend: 0x0, symName: _strip, symObjAddr: 0xC4, symBinAddr: 0x100002D80, symSize: 0x178 }
+  - { offset: 0x1EA, size: 0x8, addend: 0x0, symName: _save, symObjAddr: 0x23C, symBinAddr: 0x100002EF8, symSize: 0xE0 }
+  - { offset: 0x270, size: 0x8, addend: 0x0, symName: _retrieve, symObjAddr: 0x31C, symBinAddr: 0x100002FD8, symSize: 0x44C }
+  - { offset: 0x3B2, size: 0x8, addend: 0x0, symName: _show_task, symObjAddr: 0x768, symBinAddr: 0x100003424, symSize: 0xEC }
+  - { offset: 0x438, size: 0x8, addend: 0x0, symName: _add_task, symObjAddr: 0x854, symBinAddr: 0x100003510, symSize: 0xC0 }
+  - { offset: 0x479, size: 0x8, addend: 0x0, symName: _delete_task, symObjAddr: 0x914, symBinAddr: 0x1000035D0, symSize: 0x124 }
+  - { offset: 0x4E3, size: 0x8, addend: 0x0, symName: _edit_task, symObjAddr: 0xA38, symBinAddr: 0x1000036F4, symSize: 0x114 }
+  - { offset: 0x540, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xB4C, symBinAddr: 0x100003808, symSize: 0x370 }
+...

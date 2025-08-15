@@ -1,0 +1,12 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     main
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _show_tasks, symObjAddr: 0x0, symBinAddr: 0x1000032E8, symSize: 0xAC }
+  - { offset: 0x4D, size: 0x8, addend: 0x0, symName: _DATA_FILE, symObjAddr: 0xC10, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0xE8, size: 0x8, addend: 0x0, symName: _show_tasks, symObjAddr: 0x0, symBinAddr: 0x1000032E8, symSize: 0xAC }
+  - { offset: 0x11A, size: 0x8, addend: 0x0, symName: _add_task, symObjAddr: 0xAC, symBinAddr: 0x100003394, symSize: 0x8C }
+  - { offset: 0x177, size: 0x8, addend: 0x0, symName: _delete_last_task, symObjAddr: 0x138, symBinAddr: 0x100003420, symSize: 0x258 }
+  - { offset: 0x22A, size: 0x8, addend: 0x0, symName: _delete, symObjAddr: 0x390, symBinAddr: 0x100003678, symSize: 0x1FC }
+  - { offset: 0x2CD, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x58C, symBinAddr: 0x100003874, symSize: 0x384 }
+...
